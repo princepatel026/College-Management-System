@@ -1,0 +1,420 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CSS Custom Properties for Theme System */
+:root {
+  --accent-color: #3B82F6;
+  --base-font-size: 16px;
+}
+
+/* Dark mode styles */
+.dark {
+  color-scheme: dark;
+}
+
+.dark body {
+  background-color: #111827;
+  color: #f9fafb;
+}
+
+.dark .bg-white {
+  background-color: #1f2937 !important;
+}
+
+.dark .bg-gray-50 {
+  background-color: #111827 !important;
+}
+
+.dark .bg-gray-100 {
+  background-color: #374151 !important;
+}
+
+.dark .bg-gray-200 {
+  background-color: #4b5563 !important;
+}
+
+.dark .text-gray-900 {
+  color: #f9fafb !important;
+}
+
+.dark .text-gray-800 {
+  color: #f3f4f6 !important;
+}
+
+.dark .text-gray-700 {
+  color: #d1d5db !important;
+}
+
+.dark .text-gray-600 {
+  color: #9ca3af !important;
+}
+
+.dark .text-gray-500 {
+  color: #6b7280 !important;
+}
+
+.dark .text-gray-400 {
+  color: #9ca3af !important;
+}
+
+.dark .border-gray-200 {
+  border-color: #374151 !important;
+}
+
+.dark .border-gray-300 {
+  border-color: #4b5563 !important;
+}
+
+.dark .border-gray-100 {
+  border-color: #374151 !important;
+}
+
+/* Hover states for dark mode */
+.dark .hover\:bg-gray-50:hover {
+  background-color: #374151 !important;
+}
+
+.dark .hover\:bg-gray-100:hover {
+  background-color: #4b5563 !important;
+}
+
+.dark .hover\:text-gray-700:hover {
+  color: #d1d5db !important;
+}
+
+.dark .hover\:text-gray-600:hover {
+  color: #9ca3af !important;
+}
+
+/* Focus states for dark mode */
+.dark .focus\:ring-blue-500:focus {
+  --tw-ring-color: var(--accent-color);
+}
+
+/* Gradient backgrounds for dark mode */
+.dark .bg-gradient-to-br {
+  background: linear-gradient(to bottom right, #111827, #1f2937, #374151) !important;
+}
+
+/* Card shadows for dark mode */
+.dark .shadow-sm {
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.3) !important;
+}
+
+.dark .shadow-lg {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3), 0 4px 6px -2px rgba(0, 0, 0, 0.2) !important;
+}
+
+.dark .shadow-xl {
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Input fields for dark mode */
+.dark input[type="text"],
+.dark input[type="email"],
+.dark input[type="password"],
+.dark input[type="tel"],
+.dark input[type="number"],
+.dark select,
+.dark textarea {
+  background-color: #374151 !important;
+  border-color: #4b5563 !important;
+  color: #f9fafb !important;
+}
+
+.dark input[type="text"]:focus,
+.dark input[type="email"]:focus,
+.dark input[type="password"]:focus,
+.dark input[type="tel"]:focus,
+.dark input[type="number"]:focus,
+.dark select:focus,
+.dark textarea:focus {
+  background-color: #374151 !important;
+  border-color: var(--accent-color) !important;
+  --tw-ring-color: var(--accent-color);
+}
+
+.dark input::placeholder {
+  color: #9ca3af !important;
+}
+
+/* Button styles for dark mode */
+.dark .bg-blue-600 {
+  background-color: var(--accent-color) !important;
+}
+
+.dark .hover\:bg-blue-700:hover {
+  background-color: color-mix(in srgb, var(--accent-color) 90%, black) !important;
+}
+
+/* Table styles for dark mode */
+.dark table {
+  color: #f9fafb !important;
+}
+
+.dark th {
+  color: #d1d5db !important;
+}
+
+.dark td {
+  color: #f9fafb !important;
+}
+
+/* Modal styles for dark mode */
+.dark .bg-black {
+  background-color: rgba(0, 0, 0, 0.8) !important;
+}
+
+/* Notification and status colors for dark mode */
+.dark .bg-green-100 {
+  background-color: #064e3b !important;
+}
+
+.dark .text-green-700 {
+  color: #34d399 !important;
+}
+
+.dark .bg-red-100 {
+  background-color: #7f1d1d !important;
+}
+
+.dark .text-red-700 {
+  color: #fca5a5 !important;
+}
+
+.dark .bg-yellow-100 {
+  background-color: #78350f !important;
+}
+
+.dark .text-yellow-700 {
+  color: #fbbf24 !important;
+}
+
+.dark .bg-blue-100 {
+  background-color: #1e3a8a !important;
+}
+
+.dark .text-blue-700 {
+  color: #60a5fa !important;
+}
+
+.dark .bg-purple-100 {
+  background-color: #581c87 !important;
+}
+
+.dark .text-purple-700 {
+  color: #c084fc !important;
+}
+
+/* Special background colors for dark mode */
+.dark .bg-blue-50 {
+  background-color: #1e3a8a !important;
+}
+
+.dark .bg-red-50 {
+  background-color: #7f1d1d !important;
+}
+
+.dark .bg-green-50 {
+  background-color: #064e3b !important;
+}
+
+.dark .bg-yellow-50 {
+  background-color: #78350f !important;
+}
+
+/* Border colors for special sections */
+.dark .border-red-200 {
+  border-color: #dc2626 !important;
+}
+
+.dark .border-blue-200 {
+  border-color: #2563eb !important;
+}
+
+.dark .border-green-200 {
+  border-color: #16a34a !important;
+}
+
+.dark .border-yellow-200 {
+  border-color: #ca8a04 !important;
+}
+
+/* Text colors for special sections */
+.dark .text-red-600 {
+  color: #fca5a5 !important;
+}
+
+.dark .text-blue-600 {
+  color: #60a5fa !important;
+}
+
+.dark .text-green-600 {
+  color: #34d399 !important;
+}
+
+.dark .text-yellow-600 {
+  color: #fbbf24 !important;
+}
+
+.dark .text-red-800 {
+  color: #fca5a5 !important;
+}
+
+.dark .text-blue-800 {
+  color: #60a5fa !important;
+}
+
+.dark .text-green-800 {
+  color: #34d399 !important;
+}
+
+.dark .text-yellow-800 {
+  color: #fbbf24 !important;
+}
+
+/* Auto theme detection */
+@media (prefers-color-scheme: dark) {
+  .theme-auto {
+    color-scheme: dark;
+  }
+  
+  .theme-auto body {
+    background-color: #111827;
+    color: #f9fafb;
+  }
+  
+  .theme-auto .bg-white {
+    background-color: #1f2937 !important;
+  }
+  
+  .theme-auto .text-gray-900 {
+    color: #f9fafb !important;
+  }
+  
+  .theme-auto .text-gray-700 {
+    color: #d1d5db !important;
+  }
+  
+  .theme-auto .text-gray-600 {
+    color: #9ca3af !important;
+  }
+  
+  .theme-auto .text-gray-500 {
+    color: #6b7280 !important;
+  }
+  
+  .theme-auto .bg-gray-50 {
+    background-color: #111827 !important;
+  }
+  
+  .theme-auto .bg-gray-100 {
+    background-color: #374151 !important;
+  }
+  
+  .theme-auto .border-gray-200 {
+    border-color: #374151 !important;
+  }
+  
+  .theme-auto .border-gray-300 {
+    border-color: #4b5563 !important;
+  }
+  
+  /* Special colors for auto theme */
+  .theme-auto .bg-blue-50 {
+    background-color: #1e3a8a !important;
+  }
+  
+  .theme-auto .bg-red-50 {
+    background-color: #7f1d1d !important;
+  }
+  
+  .theme-auto .text-blue-700 {
+    color: #60a5fa !important;
+  }
+  
+  .theme-auto .text-red-700 {
+    color: #fca5a5 !important;
+  }
+  
+  .theme-auto .text-blue-600 {
+    color: #60a5fa !important;
+  }
+  
+  .theme-auto .text-red-600 {
+    color: #fca5a5 !important;
+  }
+}
+
+/* Font size system */
+.font-size-small {
+  font-size: 14px;
+}
+
+.font-size-medium {
+  font-size: 16px;
+}
+
+.font-size-large {
+  font-size: 18px;
+}
+
+/* Compact mode */
+.compact-mode .p-6 {
+  padding: 1rem !important;
+}
+
+.compact-mode .p-4 {
+  padding: 0.75rem !important;
+}
+
+.compact-mode .space-y-6 > * + * {
+  margin-top: 1rem !important;
+}
+
+.compact-mode .space-y-4 > * + * {
+  margin-top: 0.75rem !important;
+}
+
+/* Sidebar positioning */
+.sidebar-right .lg\:ml-64 {
+  margin-left: 0 !important;
+  margin-right: 16rem !important;
+}
+
+.sidebar-right .lg\:flex {
+  right: 0 !important;
+  left: auto !important;
+}
+
+/* Animation controls */
+.no-animations * {
+  transition: none !important;
+  animation: none !important;
+}
+
+/* Accent color application */
+.accent-blue {
+  --accent-color: #3B82F6;
+}
+
+.accent-purple {
+  --accent-color: #8B5CF6;
+}
+
+.accent-green {
+  --accent-color: #10B981;
+}
+
+.accent-red {
+  --accent-color: #EF4444;
+}
+
+.accent-orange {
+  --accent-color: #F59E0B;
+}
+
+.accent-pink {
+  --accent-color: #EC4899;
+}
